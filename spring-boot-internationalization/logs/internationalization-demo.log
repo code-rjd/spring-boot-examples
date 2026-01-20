@@ -1,0 +1,123 @@
+19-01-2026 00:11:22.760 [SpringApplicationShutdownHook] INFO  io.undertow.stop - stopping server: Undertow - 2.2.28.Final
+19-01-2026 00:11:22.776 [SpringApplicationShutdownHook] INFO  io.undertow.servlet.log - Destroying Spring FrameworkServlet 'dispatcherServlet'
+19-01-2026 00:11:27.755 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarting - Starting InternationalizationDemoApplication using Java 21.0.8 with PID 9536 (D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization\target\classes started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization)
+19-01-2026 00:11:27.757 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 00:11:29.006 [main] WARN  io.undertow.websockets.jsr.handleDeployment - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+19-01-2026 00:11:29.024 [main] INFO  io.undertow.servlet.log - Initializing Spring embedded WebApplicationContext
+19-01-2026 00:11:29.024 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1155 ms
+19-01-2026 00:11:29.390 [main] INFO  io.undertow.start - starting server: Undertow - 2.3.12.Final
+19-01-2026 00:11:29.398 [main] INFO  org.xnio.<clinit> - XNIO version 3.8.8.Final
+19-01-2026 00:11:29.405 [main] INFO  org.xnio.nio.<clinit> - XNIO NIO Implementation Version 3.8.8.Final
+19-01-2026 00:11:29.523 [main] INFO  org.jboss.threads.<clinit> - JBoss Threads version 3.5.0.Final
+19-01-2026 00:11:29.601 [main] INFO  o.s.b.w.e.undertow.UndertowWebServer.start - Undertow started on port 8080 (http)
+19-01-2026 00:11:29.617 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarted - Started InternationalizationDemoApplication in 2.427 seconds (process running for 3.453)
+19-01-2026 00:11:33.240 [XNIO-1 task-2] INFO  io.undertow.servlet.log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+19-01-2026 00:11:33.240 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Initializing Servlet 'dispatcherServlet'
+19-01-2026 00:11:33.242 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Completed initialization in 2 ms
+19-01-2026 00:20:20.049 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils.detectDefaultConfigurationClasses - Could not detect default configuration classes for test class [com.coderjd.practice.spring_boot_internationalization.SpringBootInternationalizationApplicationTests]: SpringBootInternationalizationApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19-01-2026 00:20:20.160 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper.getOrFindConfigurationClasses - Found @SpringBootConfiguration com.coderjd.practice.spring_boot_internationalization.InternationalizationDemoApplication for test class com.coderjd.practice.spring_boot_internationalization.SpringBootInternationalizationApplicationTests
+19-01-2026 00:20:20.489 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStarting - Starting SpringBootInternationalizationApplicationTests using Java 21.0.8 with PID 4960 (started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization)
+19-01-2026 00:20:20.491 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 00:20:22.219 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStarted - Started SpringBootInternationalizationApplicationTests in 1.94 seconds (process running for 3.023)
+19-01-2026 00:20:27.068 [SpringApplicationShutdownHook] INFO  io.undertow.stop - stopping server: Undertow - 2.3.12.Final
+19-01-2026 00:20:27.072 [SpringApplicationShutdownHook] INFO  io.undertow.servlet.log - Destroying Spring FrameworkServlet 'dispatcherServlet'
+19-01-2026 00:20:31.150 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarting - Starting InternationalizationDemoApplication using Java 21.0.8 with PID 2416 (D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization\target\classes started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization)
+19-01-2026 00:20:31.153 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 00:20:32.256 [main] WARN  io.undertow.websockets.jsr.handleDeployment - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+19-01-2026 00:20:32.274 [main] INFO  io.undertow.servlet.log - Initializing Spring embedded WebApplicationContext
+19-01-2026 00:20:32.274 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1061 ms
+19-01-2026 00:20:32.905 [main] INFO  io.undertow.start - starting server: Undertow - 2.3.12.Final
+19-01-2026 00:20:32.911 [main] INFO  org.xnio.<clinit> - XNIO version 3.8.8.Final
+19-01-2026 00:20:32.919 [main] INFO  org.xnio.nio.<clinit> - XNIO NIO Implementation Version 3.8.8.Final
+19-01-2026 00:20:33.076 [main] INFO  org.jboss.threads.<clinit> - JBoss Threads version 3.5.0.Final
+19-01-2026 00:20:33.165 [main] INFO  o.s.b.w.e.undertow.UndertowWebServer.start - Undertow started on port 8080 (http)
+19-01-2026 00:20:33.175 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarted - Started InternationalizationDemoApplication in 2.392 seconds (process running for 3.09)
+19-01-2026 00:20:39.239 [XNIO-1 task-2] INFO  io.undertow.servlet.log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+19-01-2026 00:20:39.240 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Initializing Servlet 'dispatcherServlet'
+19-01-2026 00:20:39.243 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Completed initialization in 3 ms
+19-01-2026 00:22:55.091 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils.detectDefaultConfigurationClasses - Could not detect default configuration classes for test class [com.coderjd.practice.spring_boot_internationalization.SpringBootInternationalizationApplicationTests]: SpringBootInternationalizationApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19-01-2026 00:22:55.187 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper.getOrFindConfigurationClasses - Found @SpringBootConfiguration com.coderjd.practice.spring_boot_internationalization.InternationalizationDemoApplication for test class com.coderjd.practice.spring_boot_internationalization.SpringBootInternationalizationApplicationTests
+19-01-2026 00:22:55.613 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStarting - Starting SpringBootInternationalizationApplicationTests using Java 21.0.8 with PID 12816 (started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization)
+19-01-2026 00:22:55.614 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 00:22:56.943 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStarted - Started SpringBootInternationalizationApplicationTests in 1.618 seconds (process running for 2.741)
+19-01-2026 00:23:21.469 [SpringApplicationShutdownHook] INFO  io.undertow.stop - stopping server: Undertow - 2.3.12.Final
+19-01-2026 00:23:21.472 [SpringApplicationShutdownHook] INFO  io.undertow.servlet.log - Destroying Spring FrameworkServlet 'dispatcherServlet'
+19-01-2026 00:23:24.741 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarting - Starting InternationalizationDemoApplication using Java 21.0.8 with PID 13996 (D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization\target\classes started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization)
+19-01-2026 00:23:24.745 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 00:23:25.785 [main] WARN  io.undertow.websockets.jsr.handleDeployment - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+19-01-2026 00:23:25.802 [main] INFO  io.undertow.servlet.log - Initializing Spring embedded WebApplicationContext
+19-01-2026 00:23:25.803 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 999 ms
+19-01-2026 00:23:26.201 [main] INFO  io.undertow.start - starting server: Undertow - 2.3.12.Final
+19-01-2026 00:23:26.208 [main] INFO  org.xnio.<clinit> - XNIO version 3.8.8.Final
+19-01-2026 00:23:26.218 [main] INFO  org.xnio.nio.<clinit> - XNIO NIO Implementation Version 3.8.8.Final
+19-01-2026 00:23:26.353 [main] INFO  org.jboss.threads.<clinit> - JBoss Threads version 3.5.0.Final
+19-01-2026 00:23:26.444 [main] INFO  o.s.b.w.e.undertow.UndertowWebServer.start - Undertow started on port 8080 (http)
+19-01-2026 00:23:26.452 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarted - Started InternationalizationDemoApplication in 2.101 seconds (process running for 2.725)
+19-01-2026 00:23:31.168 [XNIO-1 task-2] INFO  io.undertow.servlet.log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+19-01-2026 00:23:31.169 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Initializing Servlet 'dispatcherServlet'
+19-01-2026 00:23:31.171 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Completed initialization in 2 ms
+19-01-2026 00:25:42.507 [SpringApplicationShutdownHook] INFO  io.undertow.stop - stopping server: Undertow - 2.3.12.Final
+19-01-2026 00:25:42.511 [SpringApplicationShutdownHook] INFO  io.undertow.servlet.log - Destroying Spring FrameworkServlet 'dispatcherServlet'
+19-01-2026 00:25:51.462 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils.detectDefaultConfigurationClasses - Could not detect default configuration classes for test class [com.coderjd.practice.spring_boot_internationalization.SpringBootInternationalizationApplicationTests]: SpringBootInternationalizationApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19-01-2026 00:25:51.551 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper.getOrFindConfigurationClasses - Found @SpringBootConfiguration com.coderjd.practice.spring_boot_internationalization.InternationalizationDemoApplication for test class com.coderjd.practice.spring_boot_internationalization.SpringBootInternationalizationApplicationTests
+19-01-2026 00:25:51.879 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStarting - Starting SpringBootInternationalizationApplicationTests using Java 21.0.8 with PID 18764 (started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization)
+19-01-2026 00:25:51.880 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 00:25:53.002 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStarted - Started SpringBootInternationalizationApplicationTests in 1.332 seconds (process running for 2.347)
+19-01-2026 00:26:20.114 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarting - Starting InternationalizationDemoApplication using Java 21.0.8 with PID 16140 (D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization\target\classes started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization)
+19-01-2026 00:26:20.116 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 00:26:21.209 [main] WARN  io.undertow.websockets.jsr.handleDeployment - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+19-01-2026 00:26:21.230 [main] INFO  io.undertow.servlet.log - Initializing Spring embedded WebApplicationContext
+19-01-2026 00:26:21.230 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1057 ms
+19-01-2026 00:26:21.592 [main] INFO  io.undertow.start - starting server: Undertow - 2.3.12.Final
+19-01-2026 00:26:21.598 [main] INFO  org.xnio.<clinit> - XNIO version 3.8.8.Final
+19-01-2026 00:26:21.605 [main] INFO  org.xnio.nio.<clinit> - XNIO NIO Implementation Version 3.8.8.Final
+19-01-2026 00:26:21.746 [main] INFO  org.jboss.threads.<clinit> - JBoss Threads version 3.5.0.Final
+19-01-2026 00:26:21.833 [main] INFO  o.s.b.w.e.undertow.UndertowWebServer.start - Undertow started on port 8080 (http)
+19-01-2026 00:26:21.843 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarted - Started InternationalizationDemoApplication in 2.134 seconds (process running for 2.748)
+19-01-2026 00:26:24.505 [XNIO-1 task-2] INFO  io.undertow.servlet.log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+19-01-2026 00:26:24.506 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Initializing Servlet 'dispatcherServlet'
+19-01-2026 00:26:24.507 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Completed initialization in 1 ms
+19-01-2026 00:30:03.435 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils.detectDefaultConfigurationClasses - Could not detect default configuration classes for test class [com.coderjd.practice.spring_boot_internationalization.SpringBootInternationalizationApplicationTests]: SpringBootInternationalizationApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19-01-2026 00:30:03.614 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper.getOrFindConfigurationClasses - Found @SpringBootConfiguration com.coderjd.practice.spring_boot_internationalization.InternationalizationDemoApplication for test class com.coderjd.practice.spring_boot_internationalization.SpringBootInternationalizationApplicationTests
+19-01-2026 00:30:04.100 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStarting - Starting SpringBootInternationalizationApplicationTests using Java 21.0.8 with PID 9700 (started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization)
+19-01-2026 00:30:04.102 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 00:30:05.706 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStarted - Started SpringBootInternationalizationApplicationTests in 1.913 seconds (process running for 3.082)
+19-01-2026 00:30:11.785 [SpringApplicationShutdownHook] INFO  io.undertow.stop - stopping server: Undertow - 2.3.12.Final
+19-01-2026 00:30:11.789 [SpringApplicationShutdownHook] INFO  io.undertow.servlet.log - Destroying Spring FrameworkServlet 'dispatcherServlet'
+19-01-2026 00:30:15.007 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarting - Starting InternationalizationDemoApplication using Java 21.0.8 with PID 12596 (D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization\target\classes started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization)
+19-01-2026 00:30:15.009 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 00:30:16.335 [main] WARN  io.undertow.websockets.jsr.handleDeployment - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+19-01-2026 00:30:16.356 [main] INFO  io.undertow.servlet.log - Initializing Spring embedded WebApplicationContext
+19-01-2026 00:30:16.356 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1287 ms
+19-01-2026 00:30:16.760 [main] INFO  io.undertow.start - starting server: Undertow - 2.3.12.Final
+19-01-2026 00:30:16.769 [main] INFO  org.xnio.<clinit> - XNIO version 3.8.8.Final
+19-01-2026 00:30:16.776 [main] INFO  org.xnio.nio.<clinit> - XNIO NIO Implementation Version 3.8.8.Final
+19-01-2026 00:30:16.902 [main] INFO  org.jboss.threads.<clinit> - JBoss Threads version 3.5.0.Final
+19-01-2026 00:30:16.984 [main] INFO  o.s.b.w.e.undertow.UndertowWebServer.start - Undertow started on port 8080 (http)
+19-01-2026 00:30:16.993 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarted - Started InternationalizationDemoApplication in 2.356 seconds (process running for 3.023)
+19-01-2026 00:30:20.106 [XNIO-1 task-2] INFO  io.undertow.servlet.log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+19-01-2026 00:30:20.106 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Initializing Servlet 'dispatcherServlet'
+19-01-2026 00:30:20.107 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Completed initialization in 0 ms
+19-01-2026 00:32:46.124 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils.detectDefaultConfigurationClasses - Could not detect default configuration classes for test class [com.coderjd.practice.spring_boot_internationalization.SpringBootInternationalizationApplicationTests]: SpringBootInternationalizationApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19-01-2026 00:32:46.207 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper.getOrFindConfigurationClasses - Found @SpringBootConfiguration com.coderjd.practice.spring_boot_internationalization.InternationalizationDemoApplication for test class com.coderjd.practice.spring_boot_internationalization.SpringBootInternationalizationApplicationTests
+19-01-2026 00:32:46.583 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStarting - Starting SpringBootInternationalizationApplicationTests using Java 21.0.8 with PID 17728 (started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization)
+19-01-2026 00:32:46.584 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 00:32:48.007 [main] INFO  c.c.p.s.SpringBootInternationalizationApplicationTests.logStarted - Started SpringBootInternationalizationApplicationTests in 1.662 seconds (process running for 2.757)
+19-01-2026 00:32:53.254 [SpringApplicationShutdownHook] INFO  io.undertow.stop - stopping server: Undertow - 2.3.12.Final
+19-01-2026 00:32:53.258 [SpringApplicationShutdownHook] INFO  io.undertow.servlet.log - Destroying Spring FrameworkServlet 'dispatcherServlet'
+19-01-2026 00:32:56.978 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarting - Starting InternationalizationDemoApplication using Java 21.0.8 with PID 2548 (D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization\target\classes started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-internationalization)
+19-01-2026 00:32:56.982 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 00:32:58.001 [main] WARN  io.undertow.websockets.jsr.handleDeployment - UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+19-01-2026 00:32:58.019 [main] INFO  io.undertow.servlet.log - Initializing Spring embedded WebApplicationContext
+19-01-2026 00:32:58.019 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 979 ms
+19-01-2026 00:32:58.451 [main] INFO  io.undertow.start - starting server: Undertow - 2.3.12.Final
+19-01-2026 00:32:58.456 [main] INFO  org.xnio.<clinit> - XNIO version 3.8.8.Final
+19-01-2026 00:32:58.466 [main] INFO  org.xnio.nio.<clinit> - XNIO NIO Implementation Version 3.8.8.Final
+19-01-2026 00:32:58.594 [main] INFO  org.jboss.threads.<clinit> - JBoss Threads version 3.5.0.Final
+19-01-2026 00:32:58.673 [main] INFO  o.s.b.w.e.undertow.UndertowWebServer.start - Undertow started on port 8080 (http)
+19-01-2026 00:32:58.685 [main] INFO  c.c.p.s.InternationalizationDemoApplication.logStarted - Started InternationalizationDemoApplication in 2.106 seconds (process running for 2.755)
+19-01-2026 00:33:27.086 [XNIO-1 task-2] INFO  io.undertow.servlet.log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+19-01-2026 00:33:27.088 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Initializing Servlet 'dispatcherServlet'
+19-01-2026 00:33:27.091 [XNIO-1 task-2] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Completed initialization in 1 ms
+19-01-2026 00:33:38.692 [SpringApplicationShutdownHook] INFO  io.undertow.stop - stopping server: Undertow - 2.3.12.Final
+19-01-2026 00:33:38.696 [SpringApplicationShutdownHook] INFO  io.undertow.servlet.log - Destroying Spring FrameworkServlet 'dispatcherServlet'

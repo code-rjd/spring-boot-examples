@@ -1,0 +1,76 @@
+server:
+  port:8081
+
+eureka:
+    client:
+      eureka:
+        client:
+          register-with-eureka: true
+          fetch-registry: true
+          service-url:
+            defaultZone: http://localhost:8080/eureka/
+spring:
+  application:
+    name: student-management
+  cloud:
+    compatibility-verifier:
+      enabled: false
+
+logging:
+  level:
+    com.coderjd.practice: INFO
+
+
+management:
+  endpoint:
+    shutdown:
+      enabled: true
+      enabled-by-default: true
+      info:
+          enabled: true
+      health:
+            enabled: true
+
+      metrics:
+        enabled: true
+      prometheus:
+        enabled: true
+
+
+
+
+    #Enable security for management
+    security:
+      enabled: false
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+  port: 9000
+
+  metrics:
+      export:
+        prometheus:
+          enabled: true
+
+  #management.security.roles=ADMIN
+  #security.basic.enabled=true
+  #security.user.name=admin
+  #security.user.password=admin
+  
+  # Configuring management endpoints to be enabled by default
+  
+  # Enable info endpoint
+  # please find the other endpoints here:
+  #https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html#production-ready-endpoints-exposing-endpoints
+  
+  # Set management port
+
+  
+  # Use the technology-specific include and exclude properties to change which endpoints are exposed
+  #management.endpoints.jmx.exposure.exclude=sessions
+  #management.endpoints.jmx.exposure.include=*
+  #management.endpoints.web.exposure.exclude=liquibase,sessions
+  #management.endpoints.web.exposure.include=info, health
+  

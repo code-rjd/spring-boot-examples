@@ -1,0 +1,368 @@
+19-01-2026 10:54:28.685 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils.detectDefaultConfigurationClasses - Could not detect default configuration classes for test class [com.coderjd.practice.spring.boot.filters.spring_boot_filters.InterceptorDemoApplicationTests]: InterceptorDemoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19-01-2026 10:54:28.822 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper.getOrFindConfigurationClasses - Found @SpringBootConfiguration com.coderjd.practice.spring.boot.filters.spring_boot_filters.InterceptorDemoApplication for test class com.coderjd.practice.spring.boot.filters.spring_boot_filters.InterceptorDemoApplicationTests
+19-01-2026 10:54:28.983 [main] INFO  o.s.b.d.r.RestartApplicationListener.onApplicationStartingEvent - Restart disabled due to context in which it is running
+19-01-2026 10:54:29.296 [main] INFO  c.c.p.s.b.f.s.InterceptorDemoApplicationTests.logStarting - Starting InterceptorDemoApplicationTests using Java 21.0.8 with PID 11448 (started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-filters)
+19-01-2026 10:54:29.297 [main] INFO  c.c.p.s.b.f.s.InterceptorDemoApplicationTests.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 10:54:30.784 [main] INFO  o.s.cloud.context.scope.GenericScope.setSerializationId - BeanFactory id=60b45347-97ca-36b9-af6d-6dfb65ae9278
+19-01-2026 10:54:30.876 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+19-01-2026 10:54:30.880 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+19-01-2026 10:54:31.362 [main] INFO  o.s.b.a.w.s.WelcomePageHandlerMapping.<init> - Adding welcome page: class path resource [static/index.html]
+19-01-2026 10:54:32.282 [main] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger.afterPropertiesSet - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+19-01-2026 10:54:32.549 [main] INFO  o.s.c.n.eureka.InstanceInfoFactory.create - Setting initial instance status as: STARTING
+19-01-2026 10:54:32.579 [main] INFO  c.netflix.discovery.DiscoveryClient.<init> - Initializing Eureka in region us-east-1
+19-01-2026 10:54:32.581 [main] INFO  c.netflix.discovery.DiscoveryClient.<init> - Client configured to neither register nor query for data.
+19-01-2026 10:54:32.585 [main] INFO  c.netflix.discovery.DiscoveryClient.<init> - Discovery Client initialized at timestamp 1768800272583 with initial instances count: 0
+19-01-2026 10:54:32.641 [main] INFO  c.n.e.DefaultEurekaServerContext.initialize - Initializing ...
+19-01-2026 10:54:32.644 [main] INFO  c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - Adding new peer nodes [http://localhost:8080/eureka/]
+19-01-2026 10:54:32.919 [main] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON encoding codec LegacyJacksonJson
+19-01-2026 10:54:32.919 [main] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON decoding codec LegacyJacksonJson
+19-01-2026 10:54:32.919 [main] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML encoding codec XStreamXml
+19-01-2026 10:54:32.920 [main] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML decoding codec XStreamXml
+19-01-2026 10:54:32.996 [main] INFO  c.n.eureka.cluster.PeerEurekaNodes.start - Replica node URL:  http://localhost:8080/eureka/
+19-01-2026 10:54:33.012 [main] INFO  c.n.e.r.AbstractInstanceRegistry.initRemoteRegionRegistry - Finished initializing remote region registries. All known remote regions: []
+19-01-2026 10:54:33.013 [main] INFO  c.n.e.DefaultEurekaServerContext.initialize - Initialized
+19-01-2026 10:54:33.128 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver.<init> - Exposing 17 endpoints beneath base path ''
+19-01-2026 10:54:33.188 [main] INFO  o.s.c.n.e.s.EurekaServiceRegistry.register - Registering application UNKNOWN with eureka with status UP
+19-01-2026 10:54:33.208 [Thread-11] INFO  o.s.c.n.e.s.EurekaServerBootstrap.isAws - isAws returned false
+19-01-2026 10:54:33.210 [Thread-11] INFO  o.s.c.n.e.s.EurekaServerBootstrap.initEurekaServerContext - Initialized server context
+19-01-2026 10:54:33.210 [Thread-11] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Got 1 instances from neighboring DS node
+19-01-2026 10:54:33.210 [Thread-11] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Renew threshold is: 1
+19-01-2026 10:54:33.210 [Thread-11] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Changing status to UP
+19-01-2026 10:54:33.213 [Thread-11] INFO  o.s.c.n.e.s.EurekaServerInitializerConfiguration.lambda$start$0 - Started Eureka Server
+19-01-2026 10:54:33.220 [main] INFO  c.c.p.s.b.f.s.InterceptorDemoApplicationTests.logStarted - Started InterceptorDemoApplicationTests in 4.251 seconds (process running for 6.707)
+19-01-2026 10:54:33.352 [main] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.run - No arguments are provided to this program
+19-01-2026 10:54:34.251 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServiceRegistry.deregister - Unregistering application UNKNOWN with eureka with status DOWN
+19-01-2026 10:54:34.253 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Shutting down Eureka Server..
+19-01-2026 10:54:34.254 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+19-01-2026 10:54:34.254 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+19-01-2026 10:54:34.255 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Eureka Service is now shutdown...
+19-01-2026 10:54:34.256 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+19-01-2026 10:54:34.257 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+19-01-2026 10:54:34.255 [Eureka-Jersey3Client-Conn-Cleaner2] ERROR c.n.d.s.t.j.EurekaJersey3ClientImpl.run - Cannot clean connections
+java.lang.IllegalStateException: Client instance has been closed.
+	at org.glassfish.jersey.internal.guava.Preconditions.checkState(Preconditions.java:169)
+	at org.glassfish.jersey.client.JerseyClient.checkNotClosed(JerseyClient.java:248)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:363)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:54)
+	at com.netflix.discovery.shared.transport.jersey3.EurekaJersey3ClientImpl$ConnectionCleanerTask.run(EurekaJersey3ClientImpl.java:338)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+19-01-2026 10:54:34.263 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient.shutdown - Shutting down DiscoveryClient ...
+19-01-2026 10:54:34.263 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient.shutdown - Completed shut down of DiscoveryClient
+19-01-2026 10:55:01.547 [restartedMain] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.logStarting - Starting InterceptorDemoApplication using Java 21.0.8 with PID 10696 (D:\codeBase\Examples\spring-boot-examples\spring-boot-filters\target\classes started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-filters)
+19-01-2026 10:55:01.551 [restartedMain] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 10:55:01.658 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor.logTo - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+19-01-2026 10:55:01.659 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor.logTo - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+19-01-2026 10:55:03.441 [restartedMain] INFO  o.s.cloud.context.scope.GenericScope.setSerializationId - BeanFactory id=38b97e02-146b-3208-a7a1-6262e960d113
+19-01-2026 10:55:03.512 [restartedMain] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+19-01-2026 10:55:03.516 [restartedMain] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+19-01-2026 10:55:04.134 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer.initialize - Tomcat initialized with port 8080 (http)
+19-01-2026 10:55:04.147 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol.log - Initializing ProtocolHandler ["http-nio-8080"]
+19-01-2026 10:55:04.151 [restartedMain] INFO  o.a.catalina.core.StandardService.log - Starting service [Tomcat]
+19-01-2026 10:55:04.152 [restartedMain] INFO  o.a.catalina.core.StandardEngine.log - Starting Servlet engine: [Apache Tomcat/10.1.30]
+19-01-2026 10:55:04.230 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/].log - Initializing Spring embedded WebApplicationContext
+19-01-2026 10:55:04.231 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 2569 ms
+19-01-2026 10:55:04.895 [restartedMain] INFO  c.c.p.s.b.f.s.filters.SimpleFilter.init - Initializing filter..!!!
+19-01-2026 10:55:05.702 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON encoding codec LegacyJacksonJson
+19-01-2026 10:55:05.704 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON decoding codec LegacyJacksonJson
+19-01-2026 10:55:05.965 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML encoding codec XStreamXml
+19-01-2026 10:55:05.965 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML decoding codec XStreamXml
+19-01-2026 10:55:06.330 [restartedMain] INFO  o.s.b.a.w.s.WelcomePageHandlerMapping.<init> - Adding welcome page: class path resource [static/index.html]
+19-01-2026 10:55:07.238 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer.startServer - LiveReload server is running on port 35729
+19-01-2026 10:55:07.328 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger.afterPropertiesSet - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+19-01-2026 10:55:07.358 [restartedMain] INFO  o.s.c.n.eureka.InstanceInfoFactory.create - Setting initial instance status as: STARTING
+19-01-2026 10:55:07.388 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient.<init> - Initializing Eureka in region us-east-1
+19-01-2026 10:55:07.389 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient.<init> - Client configured to neither register nor query for data.
+19-01-2026 10:55:07.392 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient.<init> - Discovery Client initialized at timestamp 1768800307391 with initial instances count: 0
+19-01-2026 10:55:07.445 [restartedMain] INFO  c.n.e.DefaultEurekaServerContext.initialize - Initializing ...
+19-01-2026 10:55:07.449 [restartedMain] INFO  c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - Adding new peer nodes [http://localhost:8080/eureka/]
+19-01-2026 10:55:07.659 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON encoding codec LegacyJacksonJson
+19-01-2026 10:55:07.660 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON decoding codec LegacyJacksonJson
+19-01-2026 10:55:07.660 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML encoding codec XStreamXml
+19-01-2026 10:55:07.660 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML decoding codec XStreamXml
+19-01-2026 10:55:07.720 [restartedMain] INFO  c.n.eureka.cluster.PeerEurekaNodes.start - Replica node URL:  http://localhost:8080/eureka/
+19-01-2026 10:55:07.731 [restartedMain] INFO  c.n.e.r.AbstractInstanceRegistry.initRemoteRegionRegistry - Finished initializing remote region registries. All known remote regions: []
+19-01-2026 10:55:07.731 [restartedMain] INFO  c.n.e.DefaultEurekaServerContext.initialize - Initialized
+19-01-2026 10:55:07.756 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver.<init> - Exposing 17 endpoints beneath base path ''
+19-01-2026 10:55:07.872 [restartedMain] INFO  o.s.c.n.e.s.EurekaServiceRegistry.register - Registering application UNKNOWN with eureka with status UP
+19-01-2026 10:55:07.876 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol.log - Starting ProtocolHandler ["http-nio-8080"]
+19-01-2026 10:55:07.930 [Thread-15] INFO  o.s.c.n.e.s.EurekaServerBootstrap.isAws - isAws returned false
+19-01-2026 10:55:07.932 [Thread-15] INFO  o.s.c.n.e.s.EurekaServerBootstrap.initEurekaServerContext - Initialized server context
+19-01-2026 10:55:07.937 [Thread-15] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Got 1 instances from neighboring DS node
+19-01-2026 10:55:07.939 [Thread-15] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Renew threshold is: 1
+19-01-2026 10:55:07.939 [Thread-15] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Changing status to UP
+19-01-2026 10:55:07.944 [Thread-15] INFO  o.s.c.n.e.s.EurekaServerInitializerConfiguration.lambda$start$0 - Started Eureka Server
+19-01-2026 10:55:07.960 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer.start - Tomcat started on port 8080 (http) with context path '/'
+19-01-2026 10:55:07.962 [restartedMain] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration.onApplicationEvent - Updating port to 8080
+19-01-2026 10:55:08.008 [restartedMain] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.logStarted - Started InterceptorDemoApplication in 7.158 seconds (process running for 8.509)
+19-01-2026 10:55:08.147 [restartedMain] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.run - No arguments are provided to this program
+19-01-2026 10:56:07.941 [Eureka-EvictionTimer] INFO  c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+19-01-2026 10:57:07.944 [Eureka-EvictionTimer] INFO  c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 3ms
+19-01-2026 10:58:07.946 [Eureka-EvictionTimer] INFO  c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 2ms
+19-01-2026 10:59:07.947 [Eureka-EvictionTimer] INFO  c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+19-01-2026 10:59:27.597 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServiceRegistry.deregister - Unregistering application UNKNOWN with eureka with status DOWN
+19-01-2026 10:59:27.619 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Shutting down Eureka Server..
+19-01-2026 10:59:27.619 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+19-01-2026 10:59:27.622 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+19-01-2026 10:59:27.623 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Eureka Service is now shutdown...
+19-01-2026 10:59:27.625 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+19-01-2026 10:59:27.626 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+19-01-2026 10:59:27.622 [Eureka-Jersey3Client-Conn-Cleaner2] ERROR c.n.d.s.t.j.EurekaJersey3ClientImpl.run - Cannot clean connections
+java.lang.IllegalStateException: Client instance has been closed.
+	at org.glassfish.jersey.internal.guava.Preconditions.checkState(Preconditions.java:169)
+	at org.glassfish.jersey.client.JerseyClient.checkNotClosed(JerseyClient.java:248)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:363)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:54)
+	at com.netflix.discovery.shared.transport.jersey3.EurekaJersey3ClientImpl$ConnectionCleanerTask.run(EurekaJersey3ClientImpl.java:338)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+19-01-2026 10:59:27.636 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient.shutdown - Shutting down DiscoveryClient ...
+19-01-2026 10:59:27.636 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient.shutdown - Completed shut down of DiscoveryClient
+19-01-2026 12:14:53.452 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils.detectDefaultConfigurationClasses - Could not detect default configuration classes for test class [com.coderjd.practice.spring.boot.filters.spring_boot_filters.InterceptorDemoApplicationTests]: InterceptorDemoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19-01-2026 12:14:53.547 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper.getOrFindConfigurationClasses - Found @SpringBootConfiguration com.coderjd.practice.spring.boot.filters.spring_boot_filters.InterceptorDemoApplication for test class com.coderjd.practice.spring.boot.filters.spring_boot_filters.InterceptorDemoApplicationTests
+19-01-2026 12:14:53.673 [main] INFO  o.s.b.d.r.RestartApplicationListener.onApplicationStartingEvent - Restart disabled due to context in which it is running
+19-01-2026 12:14:53.988 [main] INFO  c.c.p.s.b.f.s.InterceptorDemoApplicationTests.logStarting - Starting InterceptorDemoApplicationTests using Java 21.0.8 with PID 18164 (started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-filters)
+19-01-2026 12:14:53.990 [main] INFO  c.c.p.s.b.f.s.InterceptorDemoApplicationTests.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 12:14:55.016 [main] INFO  o.s.cloud.context.scope.GenericScope.setSerializationId - BeanFactory id=60b45347-97ca-36b9-af6d-6dfb65ae9278
+19-01-2026 12:14:55.106 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+19-01-2026 12:14:55.110 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+19-01-2026 12:14:55.513 [main] INFO  o.s.b.a.w.s.WelcomePageHandlerMapping.<init> - Adding welcome page: class path resource [static/index.html]
+19-01-2026 12:14:56.309 [main] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger.afterPropertiesSet - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+19-01-2026 12:14:56.546 [main] INFO  o.s.c.n.eureka.InstanceInfoFactory.create - Setting initial instance status as: STARTING
+19-01-2026 12:14:56.569 [main] INFO  c.netflix.discovery.DiscoveryClient.<init> - Initializing Eureka in region us-east-1
+19-01-2026 12:14:56.570 [main] INFO  c.netflix.discovery.DiscoveryClient.<init> - Client configured to neither register nor query for data.
+19-01-2026 12:14:56.573 [main] INFO  c.netflix.discovery.DiscoveryClient.<init> - Discovery Client initialized at timestamp 1768805096572 with initial instances count: 0
+19-01-2026 12:14:56.627 [main] INFO  c.n.e.DefaultEurekaServerContext.initialize - Initializing ...
+19-01-2026 12:14:56.629 [main] INFO  c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - Adding new peer nodes [http://localhost:8080/eureka/]
+19-01-2026 12:14:56.801 [main] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON encoding codec LegacyJacksonJson
+19-01-2026 12:14:56.802 [main] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON decoding codec LegacyJacksonJson
+19-01-2026 12:14:56.802 [main] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML encoding codec XStreamXml
+19-01-2026 12:14:56.802 [main] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML decoding codec XStreamXml
+19-01-2026 12:14:56.873 [main] INFO  c.n.eureka.cluster.PeerEurekaNodes.start - Replica node URL:  http://localhost:8080/eureka/
+19-01-2026 12:14:56.887 [main] INFO  c.n.e.r.AbstractInstanceRegistry.initRemoteRegionRegistry - Finished initializing remote region registries. All known remote regions: []
+19-01-2026 12:14:56.887 [main] INFO  c.n.e.DefaultEurekaServerContext.initialize - Initialized
+19-01-2026 12:14:56.981 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver.<init> - Exposing 17 endpoints beneath base path ''
+19-01-2026 12:14:57.047 [main] INFO  o.s.c.n.e.s.EurekaServiceRegistry.register - Registering application UNKNOWN with eureka with status UP
+19-01-2026 12:14:57.059 [Thread-11] INFO  o.s.c.n.e.s.EurekaServerBootstrap.isAws - isAws returned false
+19-01-2026 12:14:57.060 [Thread-11] INFO  o.s.c.n.e.s.EurekaServerBootstrap.initEurekaServerContext - Initialized server context
+19-01-2026 12:14:57.060 [Thread-11] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Got 1 instances from neighboring DS node
+19-01-2026 12:14:57.060 [Thread-11] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Renew threshold is: 1
+19-01-2026 12:14:57.061 [Thread-11] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Changing status to UP
+19-01-2026 12:14:57.064 [Thread-11] INFO  o.s.c.n.e.s.EurekaServerInitializerConfiguration.lambda$start$0 - Started Eureka Server
+19-01-2026 12:14:57.069 [main] INFO  c.c.p.s.b.f.s.InterceptorDemoApplicationTests.logStarted - Started InterceptorDemoApplicationTests in 3.405 seconds (process running for 4.579)
+19-01-2026 12:14:57.150 [main] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.run - No arguments are provided to this program
+19-01-2026 12:14:57.984 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServiceRegistry.deregister - Unregistering application UNKNOWN with eureka with status DOWN
+19-01-2026 12:14:57.985 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Shutting down Eureka Server..
+19-01-2026 12:14:57.986 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+19-01-2026 12:14:57.986 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+19-01-2026 12:14:57.987 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Eureka Service is now shutdown...
+19-01-2026 12:14:57.987 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+19-01-2026 12:14:57.988 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+19-01-2026 12:14:57.986 [Eureka-Jersey3Client-Conn-Cleaner2] ERROR c.n.d.s.t.j.EurekaJersey3ClientImpl.run - Cannot clean connections
+java.lang.IllegalStateException: Client instance has been closed.
+	at org.glassfish.jersey.internal.guava.Preconditions.checkState(Preconditions.java:169)
+	at org.glassfish.jersey.client.JerseyClient.checkNotClosed(JerseyClient.java:248)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:363)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:54)
+	at com.netflix.discovery.shared.transport.jersey3.EurekaJersey3ClientImpl$ConnectionCleanerTask.run(EurekaJersey3ClientImpl.java:338)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+19-01-2026 12:14:57.995 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient.shutdown - Shutting down DiscoveryClient ...
+19-01-2026 12:14:57.996 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient.shutdown - Completed shut down of DiscoveryClient
+19-01-2026 12:15:03.798 [restartedMain] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.logStarting - Starting InterceptorDemoApplication using Java 21.0.8 with PID 1212 (D:\codeBase\Examples\spring-boot-examples\spring-boot-filters\target\classes started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-filters)
+19-01-2026 12:15:03.800 [restartedMain] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 12:15:03.850 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor.logTo - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+19-01-2026 12:15:03.850 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor.logTo - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+19-01-2026 12:15:05.026 [restartedMain] INFO  o.s.cloud.context.scope.GenericScope.setSerializationId - BeanFactory id=38b97e02-146b-3208-a7a1-6262e960d113
+19-01-2026 12:15:05.078 [restartedMain] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+19-01-2026 12:15:05.081 [restartedMain] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+19-01-2026 12:15:05.547 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer.initialize - Tomcat initialized with port 8080 (http)
+19-01-2026 12:15:05.559 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol.log - Initializing ProtocolHandler ["http-nio-8080"]
+19-01-2026 12:15:05.563 [restartedMain] INFO  o.a.catalina.core.StandardService.log - Starting service [Tomcat]
+19-01-2026 12:15:05.563 [restartedMain] INFO  o.a.catalina.core.StandardEngine.log - Starting Servlet engine: [Apache Tomcat/10.1.30]
+19-01-2026 12:15:05.629 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/].log - Initializing Spring embedded WebApplicationContext
+19-01-2026 12:15:05.629 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1778 ms
+19-01-2026 12:15:06.150 [restartedMain] INFO  c.c.p.s.b.f.s.filters.SimpleFilter.init - Initializing filter..!!!
+19-01-2026 12:15:06.704 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON encoding codec LegacyJacksonJson
+19-01-2026 12:15:06.706 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON decoding codec LegacyJacksonJson
+19-01-2026 12:15:06.953 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML encoding codec XStreamXml
+19-01-2026 12:15:06.953 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML decoding codec XStreamXml
+19-01-2026 12:15:07.247 [restartedMain] INFO  o.s.b.a.w.s.WelcomePageHandlerMapping.<init> - Adding welcome page: class path resource [static/index.html]
+19-01-2026 12:15:08.046 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer.startServer - LiveReload server is running on port 35729
+19-01-2026 12:15:08.129 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger.afterPropertiesSet - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+19-01-2026 12:15:08.153 [restartedMain] INFO  o.s.c.n.eureka.InstanceInfoFactory.create - Setting initial instance status as: STARTING
+19-01-2026 12:15:08.180 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient.<init> - Initializing Eureka in region us-east-1
+19-01-2026 12:15:08.180 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient.<init> - Client configured to neither register nor query for data.
+19-01-2026 12:15:08.183 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient.<init> - Discovery Client initialized at timestamp 1768805108182 with initial instances count: 0
+19-01-2026 12:15:08.246 [restartedMain] INFO  c.n.e.DefaultEurekaServerContext.initialize - Initializing ...
+19-01-2026 12:15:08.249 [restartedMain] INFO  c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - Adding new peer nodes [http://localhost:8080/eureka/]
+19-01-2026 12:15:08.415 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON encoding codec LegacyJacksonJson
+19-01-2026 12:15:08.415 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON decoding codec LegacyJacksonJson
+19-01-2026 12:15:08.415 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML encoding codec XStreamXml
+19-01-2026 12:15:08.415 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML decoding codec XStreamXml
+19-01-2026 12:15:08.464 [restartedMain] INFO  c.n.eureka.cluster.PeerEurekaNodes.start - Replica node URL:  http://localhost:8080/eureka/
+19-01-2026 12:15:08.479 [restartedMain] INFO  c.n.e.r.AbstractInstanceRegistry.initRemoteRegionRegistry - Finished initializing remote region registries. All known remote regions: []
+19-01-2026 12:15:08.481 [restartedMain] INFO  c.n.e.DefaultEurekaServerContext.initialize - Initialized
+19-01-2026 12:15:08.502 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver.<init> - Exposing 17 endpoints beneath base path ''
+19-01-2026 12:15:08.572 [restartedMain] INFO  o.s.c.n.e.s.EurekaServiceRegistry.register - Registering application UNKNOWN with eureka with status UP
+19-01-2026 12:15:08.576 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol.log - Starting ProtocolHandler ["http-nio-8080"]
+19-01-2026 12:15:08.584 [restartedMain] INFO  o.s.c.n.e.s.EurekaServiceRegistry.deregister - Unregistering application UNKNOWN with eureka with status DOWN
+19-01-2026 12:15:08.585 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext.refresh - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+19-01-2026 12:15:08.586 [restartedMain] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+19-01-2026 12:15:08.588 [Thread-15] INFO  o.s.c.n.e.s.EurekaServerBootstrap.isAws - isAws returned false
+19-01-2026 12:15:08.588 [Thread-15] INFO  o.s.c.n.e.s.EurekaServerBootstrap.initEurekaServerContext - Initialized server context
+19-01-2026 12:15:08.588 [Thread-15] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Got 1 instances from neighboring DS node
+19-01-2026 12:15:08.589 [Thread-15] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Renew threshold is: 1
+19-01-2026 12:15:08.587 [Eureka-Jersey3Client-Conn-Cleaner2] ERROR c.n.d.s.t.j.EurekaJersey3ClientImpl.run - Cannot clean connections
+java.lang.IllegalStateException: Client instance has been closed.
+	at org.glassfish.jersey.internal.guava.Preconditions.checkState(Preconditions.java:169)
+	at org.glassfish.jersey.client.JerseyClient.checkNotClosed(JerseyClient.java:248)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:363)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:54)
+	at com.netflix.discovery.shared.transport.jersey3.EurekaJersey3ClientImpl$ConnectionCleanerTask.run(EurekaJersey3ClientImpl.java:338)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+19-01-2026 12:15:08.590 [restartedMain] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+19-01-2026 12:15:08.590 [Thread-15] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Changing status to UP
+19-01-2026 12:15:08.591 [Thread-15] ERROR o.s.c.n.e.s.EurekaServerBootstrap.contextInitialized - Cannot bootstrap eureka server :
+java.lang.IllegalStateException: Timer already cancelled.
+	at java.base/java.util.Timer.sched(Timer.java:409)
+	at java.base/java.util.Timer.schedule(Timer.java:260)
+	at com.netflix.eureka.registry.AbstractInstanceRegistry.postInit(AbstractInstanceRegistry.java:1226)
+	at com.netflix.eureka.registry.PeerAwareInstanceRegistryImpl.openForTraffic(PeerAwareInstanceRegistryImpl.java:259)
+	at org.springframework.cloud.netflix.eureka.server.InstanceRegistry.openForTraffic(InstanceRegistry.java:77)
+	at org.springframework.cloud.netflix.eureka.server.EurekaServerBootstrap.initEurekaServerContext(EurekaServerBootstrap.java:112)
+	at org.springframework.cloud.netflix.eureka.server.EurekaServerBootstrap.contextInitialized(EurekaServerBootstrap.java:70)
+	at org.springframework.cloud.netflix.eureka.server.EurekaServerInitializerConfiguration.lambda$start$0(EurekaServerInitializerConfiguration.java:67)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+19-01-2026 12:15:08.591 [Thread-15] ERROR o.s.c.n.e.s.EurekaServerInitializerConfiguration.lambda$start$0 - Could not initialize Eureka servlet context
+java.lang.RuntimeException: Cannot bootstrap eureka server :
+	at org.springframework.cloud.netflix.eureka.server.EurekaServerBootstrap.contextInitialized(EurekaServerBootstrap.java:76)
+	at org.springframework.cloud.netflix.eureka.server.EurekaServerInitializerConfiguration.lambda$start$0(EurekaServerInitializerConfiguration.java:67)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.IllegalStateException: Timer already cancelled.
+	at java.base/java.util.Timer.sched(Timer.java:409)
+	at java.base/java.util.Timer.schedule(Timer.java:260)
+	at com.netflix.eureka.registry.AbstractInstanceRegistry.postInit(AbstractInstanceRegistry.java:1226)
+	at com.netflix.eureka.registry.PeerAwareInstanceRegistryImpl.openForTraffic(PeerAwareInstanceRegistryImpl.java:259)
+	at org.springframework.cloud.netflix.eureka.server.InstanceRegistry.openForTraffic(InstanceRegistry.java:77)
+	at org.springframework.cloud.netflix.eureka.server.EurekaServerBootstrap.initEurekaServerContext(EurekaServerBootstrap.java:112)
+	at org.springframework.cloud.netflix.eureka.server.EurekaServerBootstrap.contextInitialized(EurekaServerBootstrap.java:70)
+	... 2 common frames omitted
+19-01-2026 12:15:08.598 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient.shutdown - Shutting down DiscoveryClient ...
+19-01-2026 12:15:08.599 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient.shutdown - Completed shut down of DiscoveryClient
+19-01-2026 12:15:08.630 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger.logMessage - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+19-01-2026 12:15:08.651 [restartedMain] ERROR o.s.b.d.LoggingFailureAnalysisReporter.report - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+19-01-2026 12:15:24.523 [restartedMain] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.logStarting - Starting InterceptorDemoApplication using Java 21.0.8 with PID 7300 (D:\codeBase\Examples\spring-boot-examples\spring-boot-filters\target\classes started by Admin in D:\codeBase\Examples\spring-boot-examples\spring-boot-filters)
+19-01-2026 12:15:24.526 [restartedMain] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+19-01-2026 12:15:24.569 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor.logTo - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+19-01-2026 12:15:24.569 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor.logTo - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+19-01-2026 12:15:25.738 [restartedMain] INFO  o.s.cloud.context.scope.GenericScope.setSerializationId - BeanFactory id=38b97e02-146b-3208-a7a1-6262e960d113
+19-01-2026 12:15:25.788 [restartedMain] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+19-01-2026 12:15:25.793 [restartedMain] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+19-01-2026 12:15:26.283 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer.initialize - Tomcat initialized with port 8080 (http)
+19-01-2026 12:15:26.293 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol.log - Initializing ProtocolHandler ["http-nio-8080"]
+19-01-2026 12:15:26.296 [restartedMain] INFO  o.a.catalina.core.StandardService.log - Starting service [Tomcat]
+19-01-2026 12:15:26.297 [restartedMain] INFO  o.a.catalina.core.StandardEngine.log - Starting Servlet engine: [Apache Tomcat/10.1.30]
+19-01-2026 12:15:26.356 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/].log - Initializing Spring embedded WebApplicationContext
+19-01-2026 12:15:26.357 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1788 ms
+19-01-2026 12:15:26.819 [restartedMain] INFO  c.c.p.s.b.f.s.filters.SimpleFilter.init - Initializing filter..!!!
+19-01-2026 12:15:27.270 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON encoding codec LegacyJacksonJson
+19-01-2026 12:15:27.271 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON decoding codec LegacyJacksonJson
+19-01-2026 12:15:27.446 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML encoding codec XStreamXml
+19-01-2026 12:15:27.447 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML decoding codec XStreamXml
+19-01-2026 12:15:27.666 [restartedMain] INFO  o.s.b.a.w.s.WelcomePageHandlerMapping.<init> - Adding welcome page: class path resource [static/index.html]
+19-01-2026 12:15:28.295 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer.startServer - LiveReload server is running on port 35729
+19-01-2026 12:15:28.354 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger.afterPropertiesSet - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+19-01-2026 12:15:28.374 [restartedMain] INFO  o.s.c.n.eureka.InstanceInfoFactory.create - Setting initial instance status as: STARTING
+19-01-2026 12:15:28.390 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient.<init> - Initializing Eureka in region us-east-1
+19-01-2026 12:15:28.390 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient.<init> - Client configured to neither register nor query for data.
+19-01-2026 12:15:28.392 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient.<init> - Discovery Client initialized at timestamp 1768805128391 with initial instances count: 0
+19-01-2026 12:15:28.437 [restartedMain] INFO  c.n.e.DefaultEurekaServerContext.initialize - Initializing ...
+19-01-2026 12:15:28.439 [restartedMain] INFO  c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - Adding new peer nodes [http://localhost:8080/eureka/]
+19-01-2026 12:15:28.559 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON encoding codec LegacyJacksonJson
+19-01-2026 12:15:28.560 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON decoding codec LegacyJacksonJson
+19-01-2026 12:15:28.560 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML encoding codec XStreamXml
+19-01-2026 12:15:28.560 [restartedMain] INFO  c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML decoding codec XStreamXml
+19-01-2026 12:15:28.614 [restartedMain] INFO  c.n.eureka.cluster.PeerEurekaNodes.start - Replica node URL:  http://localhost:8080/eureka/
+19-01-2026 12:15:28.624 [restartedMain] INFO  c.n.e.r.AbstractInstanceRegistry.initRemoteRegionRegistry - Finished initializing remote region registries. All known remote regions: []
+19-01-2026 12:15:28.624 [restartedMain] INFO  c.n.e.DefaultEurekaServerContext.initialize - Initialized
+19-01-2026 12:15:28.634 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver.<init> - Exposing 17 endpoints beneath base path ''
+19-01-2026 12:15:28.682 [restartedMain] INFO  o.s.c.n.e.s.EurekaServiceRegistry.register - Registering application UNKNOWN with eureka with status UP
+19-01-2026 12:15:28.684 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol.log - Starting ProtocolHandler ["http-nio-8080"]
+19-01-2026 12:15:28.694 [Thread-15] INFO  o.s.c.n.e.s.EurekaServerBootstrap.isAws - isAws returned false
+19-01-2026 12:15:28.695 [Thread-15] INFO  o.s.c.n.e.s.EurekaServerBootstrap.initEurekaServerContext - Initialized server context
+19-01-2026 12:15:28.695 [Thread-15] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Got 1 instances from neighboring DS node
+19-01-2026 12:15:28.695 [Thread-15] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Renew threshold is: 1
+19-01-2026 12:15:28.695 [Thread-15] INFO  c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Changing status to UP
+19-01-2026 12:15:28.697 [Thread-15] INFO  o.s.c.n.e.s.EurekaServerInitializerConfiguration.lambda$start$0 - Started Eureka Server
+19-01-2026 12:15:28.701 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer.start - Tomcat started on port 8080 (http) with context path '/'
+19-01-2026 12:15:28.702 [restartedMain] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration.onApplicationEvent - Updating port to 8080
+19-01-2026 12:15:28.722 [restartedMain] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.logStarted - Started InterceptorDemoApplication in 4.554 seconds (process running for 5.264)
+19-01-2026 12:15:28.805 [restartedMain] INFO  c.c.p.s.b.f.s.InterceptorDemoApplication.run - No arguments are provided to this program
+19-01-2026 12:16:03.414 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/].log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+19-01-2026 12:16:03.414 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Initializing Servlet 'dispatcherServlet'
+19-01-2026 12:16:03.415 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet.initServletBean - Completed initialization in 1 ms
+19-01-2026 12:16:03.468 [http-nio-8080-exec-1] INFO  c.c.p.s.b.f.s.filters.SimpleFilter.doFilter - Remote Host: 0:0:0:0:0:0:0:1
+19-01-2026 12:16:03.468 [http-nio-8080-exec-1] INFO  c.c.p.s.b.f.s.filters.SimpleFilter.doFilter - Remote Address: 0:0:0:0:0:0:0:1
+19-01-2026 12:16:03.487 [http-nio-8080-exec-1] INFO  c.c.p.s.b.f.s.i.TrainingServiceInterceptor.preHandle - Inside the Interceptor->preHandle(): null::Request URL::http://localhost:8080//training:: Start Time=1768805163485
+19-01-2026 12:16:03.497 [http-nio-8080-exec-1] INFO  c.c.p.s.b.f.s.i.TrainingServiceInterceptor.afterCompletion - Inside the Interceptor->afterCompletion():Request URL::http://localhost:8080//training:: End Time=1768805163496
+19-01-2026 12:16:03.497 [http-nio-8080-exec-1] INFO  c.c.p.s.b.f.s.i.TrainingServiceInterceptor.afterCompletion - Request URL::http://localhost:8080//training:: Time Taken=12
+19-01-2026 12:16:03.512 [http-nio-8080-exec-1] INFO  c.c.p.s.b.f.s.i.TrainingServiceInterceptor.preHandle - Inside the Interceptor->preHandle(): null::Request URL::http://localhost:8080/error:: Start Time=1768805163512
+19-01-2026 12:16:03.701 [http-nio-8080-exec-1] INFO  c.c.p.s.b.f.s.i.TrainingServiceInterceptor.postHandle - Inside the Interceptor->postHandle() | Request URL::http://localhost:8080/error Sent to Handler :: Current Time=1768805163701
+19-01-2026 12:16:03.779 [http-nio-8080-exec-1] INFO  c.c.p.s.b.f.s.i.TrainingServiceInterceptor.afterCompletion - Inside the Interceptor->afterCompletion():Request URL::http://localhost:8080/error:: End Time=1768805163778
+19-01-2026 12:16:03.779 [http-nio-8080-exec-1] INFO  c.c.p.s.b.f.s.i.TrainingServiceInterceptor.afterCompletion - Request URL::http://localhost:8080/error:: Time Taken=267
+19-01-2026 12:16:28.697 [Eureka-EvictionTimer] INFO  c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+19-01-2026 12:16:45.613 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServiceRegistry.deregister - Unregistering application UNKNOWN with eureka with status DOWN
+19-01-2026 12:16:45.620 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Shutting down Eureka Server..
+19-01-2026 12:16:45.620 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+19-01-2026 12:16:45.623 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+19-01-2026 12:16:45.624 [SpringApplicationShutdownHook] INFO  o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Eureka Service is now shutdown...
+19-01-2026 12:16:45.624 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+19-01-2026 12:16:45.625 [SpringApplicationShutdownHook] INFO  c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+19-01-2026 12:16:45.620 [Eureka-Jersey3Client-Conn-Cleaner2] ERROR c.n.d.s.t.j.EurekaJersey3ClientImpl.run - Cannot clean connections
+java.lang.IllegalStateException: Client instance has been closed.
+	at org.glassfish.jersey.internal.guava.Preconditions.checkState(Preconditions.java:169)
+	at org.glassfish.jersey.client.JerseyClient.checkNotClosed(JerseyClient.java:248)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:363)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:54)
+	at com.netflix.discovery.shared.transport.jersey3.EurekaJersey3ClientImpl$ConnectionCleanerTask.run(EurekaJersey3ClientImpl.java:338)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+19-01-2026 12:16:45.634 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient.shutdown - Shutting down DiscoveryClient ...
+19-01-2026 12:16:45.635 [SpringApplicationShutdownHook] INFO  c.netflix.discovery.DiscoveryClient.shutdown - Completed shut down of DiscoveryClient
