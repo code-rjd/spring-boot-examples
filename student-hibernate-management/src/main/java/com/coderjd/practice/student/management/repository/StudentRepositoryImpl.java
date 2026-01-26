@@ -12,7 +12,7 @@ import java.util.*;
 import java.util.stream.Collectors;
 
 @Repository("studentRepository")
-public class StudentRepositoryImpl implements StudentRepository {
+public class  StudentRepositoryImpl implements StudentRepository {
 
     private final SessionFactory sessionFactory;
 
